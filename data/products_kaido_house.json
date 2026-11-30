@@ -1,13 +1,24 @@
 [
   {
-    "name": "Kaido GT Honda NSX Kaido Racing V1",
+    "name": "Kaido House X DGK 3 Pack Bundle",
     "sku": "",
     "brand": "KAIDO HOUSE",
     "scale": "1/64",
-    "price": "Regular price$40.00 USDRegular priceSale price$40.00 USDUnit price/per",
-    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG255.jpg?v=1795060524&width=533",
-    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG255.jpg?v=1795060524&width=533",
-    "url": "https://www.kaidohouse.com/products/kaido-gt-honda-nsx-kaido-racing-v1",
+    "price": "Regular price$150.00 USDRegular priceSale price$150.00 USDUnit price/per",
+    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG-DGK-Bundle.jpg?v=1795483524&width=533",
+    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG-DGK-Bundle.jpg?v=1795483524&width=533",
+    "url": "https://www.kaidohouse.com/products/dgk-bundle",
+    "description": ""
+  },
+  {
+    "name": "Kaido House X DGK 3 Pack Bundle",
+    "sku": "",
+    "brand": "KAIDO HOUSE",
+    "scale": "1/64",
+    "price": "Regular price$150.00 USDRegular priceSale price$150.00 USDUnit price/per",
+    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG-DGK-Bundle.jpg?v=1795483524&width=533",
+    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG-DGK-Bundle.jpg?v=1795483524&width=533",
+    "url": "https://www.kaidohouse.com/products/dgk-bundle",
     "description": ""
   },
   {
@@ -85,17 +96,6 @@
     "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG238.jpg?v=1792555293&width=533",
     "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG238.jpg?v=1792555293&width=533",
     "url": "https://www.kaidohouse.com/products/kaido-gt-honda-nsx-tamiya-x-kaido-house-avante",
-    "description": ""
-  },
-  {
-    "name": "Kaido GT Nissan Skyline GT-R (R34) Kaido Works® V4",
-    "sku": "",
-    "brand": "KAIDO HOUSE",
-    "scale": "1/64",
-    "price": "Regular price$40.00 USDRegular priceSale price$40.00 USDUnit price/per",
-    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG241.jpg?v=1791954775&width=533",
-    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG241.jpg?v=1791954775&width=533",
-    "url": "https://www.kaidohouse.com/products/kaido-gt-nissan-skyline-gt-r-r34-kaido-works-v4",
     "description": ""
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "name": "NISSAN Skyline FET Sports GT-R (1993 version)",
+    "name": "NISSAN Skyline FET Sports GT-R - 1993 version",
     "sku": "",
     "brand": "Tomica",
     "scale": "1/64",
@@ -11,7 +11,7 @@
     "description": ""
   },
   {
-    "name": "NISSAN Skyline FET Sports GT-R (1993 version)",
+    "name": "NISSAN Skyline FET Sports GT-R - 1993 version",
     "sku": "",
     "brand": "Tomica",
     "scale": "1/64",
@@ -22,7 +22,7 @@
     "description": ""
   },
   {
-    "name": "Toyota Sports 800 with Custom Wheels (Red)",
+    "name": "Toyota Sports 800 with Custom Wheels - Red",
     "sku": "",
     "brand": "Tomica",
     "scale": "1/64",
@@ -33,7 +33,7 @@
     "description": ""
   },
   {
-    "name": "Toyota Sports 800 with Custom Wheels (Red)",
+    "name": "Toyota Sports 800 with Custom Wheels - Red",
     "sku": "",
     "brand": "Tomica",
     "scale": "1/64",
@@ -385,17 +385,6 @@
     "description": ""
   },
   {
-    "name": "Front Wheel- IH Red, for Steel Pedal Tractor",
-    "sku": "",
-    "brand": "Tomica",
-    "scale": "1/64",
-    "price": "",
-    "image": "data/images/tomica/202fe30fb445.jpg",
-    "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/3091/11151/P10513__36334.1651008427.jpg?c=1",
-    "url": "https://us.tomy.com/right-front-wheel-ih-red-for-steel-pedal-tractor/",
-    "description": ""
-  },
-  {
     "name": "Toomies Peppa Pig Bubble Ice Cream Maker Bath Toy",
     "sku": "",
     "brand": "Tomica",
@@ -404,6 +393,17 @@
     "image": "data/images/tomica/ed2b718e8f5d.jpg",
     "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/3251/12266/E73108C1_SH_A01__34687.1659304482.jpg?c=1",
     "url": "https://us.tomy.com/toomies-peppa-pig-bubble-ice-cream-maker-bath-toy/",
+    "description": ""
+  },
+  {
+    "name": "Front Wheel- IH Red, for Steel Pedal Tractor",
+    "sku": "",
+    "brand": "Tomica",
+    "scale": "1/64",
+    "price": "",
+    "image": "data/images/tomica/202fe30fb445.jpg",
+    "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/3091/11151/P10513__36334.1651008427.jpg?c=1",
+    "url": "https://us.tomy.com/right-front-wheel-ih-red-for-steel-pedal-tractor/",
     "description": ""
   },
   {
