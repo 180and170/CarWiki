@@ -374,17 +374,6 @@
     "description": ""
   },
   {
-    "name": "ZOIDS x Monster Hunter - Knuckle Kong Rajang",
-    "sku": "",
-    "brand": "Tomica",
-    "scale": "1/64",
-    "price": "",
-    "image": "data/images/tomica/b044f4fa2862.png",
-    "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/4195/20492/TSpark-Kong-01__00548.1740501919.png?c=1",
-    "url": "https://us.tomy.com/zoids-x-monster-hunter-knuckle-kong-rajang/",
-    "description": ""
-  },
-  {
     "name": "Toomies Peppa Pig Bubble Ice Cream Maker Bath Toy",
     "sku": "",
     "brand": "Tomica",
@@ -393,6 +382,17 @@
     "image": "data/images/tomica/ed2b718e8f5d.jpg",
     "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/3251/12266/E73108C1_SH_A01__34687.1659304482.jpg?c=1",
     "url": "https://us.tomy.com/toomies-peppa-pig-bubble-ice-cream-maker-bath-toy/",
+    "description": ""
+  },
+  {
+    "name": "ZOIDS x Monster Hunter - Knuckle Kong Rajang",
+    "sku": "",
+    "brand": "Tomica",
+    "scale": "1/64",
+    "price": "",
+    "image": "data/images/tomica/b044f4fa2862.png",
+    "image_url": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/images/stencil/640x640/products/4195/20492/TSpark-Kong-01__00548.1740501919.png?c=1",
+    "url": "https://us.tomy.com/zoids-x-monster-hunter-knuckle-kong-rajang/",
     "description": ""
   },
   {

@@ -1,13 +1,24 @@
 [
   {
-    "name": "Kaido GT Nissan Skyline GT-R (R32) KHTC V1",
+    "name": "Kaido GT Nissan Skyline 2000GT-R (KPGC10) Kaido Works®  V3",
     "sku": "",
     "brand": "KAIDO HOUSE",
     "scale": "1/64",
     "price": "Regular price$40.00 USDRegular priceSale price$40.00 USDUnit price/per",
-    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG277.jpg?v=1796190484&width=533",
-    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG277.jpg?v=1796190484&width=533",
-    "url": "https://www.kaidohouse.com/products/kaido-gt-nissan-skyline-gt-r-r32-khtc-v1-1",
+    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG287.jpg?v=1796858643&width=533",
+    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG287.jpg?v=1796858643&width=533",
+    "url": "https://www.kaidohouse.com/products/kaido-gt-nissan-skyline-2000gt-r-kpgc10-kaido-works-v3",
+    "description": ""
+  },
+  {
+    "name": "Kaido GT Nissan Skyline 2000GT-R (KPGC10) Kaido Works®  V3",
+    "sku": "",
+    "brand": "KAIDO HOUSE",
+    "scale": "1/64",
+    "price": "Regular price$40.00 USDRegular priceSale price$40.00 USDUnit price/per",
+    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG287.jpg?v=1796858643&width=533",
+    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG287.jpg?v=1796858643&width=533",
+    "url": "https://www.kaidohouse.com/products/kaido-gt-nissan-skyline-2000gt-r-kpgc10-kaido-works-v3",
     "description": ""
   },
   {
@@ -85,17 +96,6 @@
     "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG198.jpg?v=1794538392&width=533",
     "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG198.jpg?v=1794538392&width=533",
     "url": "https://www.kaidohouse.com/products/kaido-gt-honda-civic-ef-kaido-loop-spec-v1",
-    "description": ""
-  },
-  {
-    "name": "Kaido GT Toyota AE86 Sprinter Treuno Kaido Racing Dev V1",
-    "sku": "",
-    "brand": "KAIDO HOUSE",
-    "scale": "1/64",
-    "price": "Regular price$40.00 USDRegular priceSale price$40.00 USDUnit price/per",
-    "image": "https://www.kaidohouse.com/cdn/shop/files/KHMG268.jpg?v=1794538033&width=533",
-    "image_url": "https://www.kaidohouse.com/cdn/shop/files/KHMG268.jpg?v=1794538033&width=533",
-    "url": "https://www.kaidohouse.com/products/kaido-gt-toyota-ae86-sprinter-treuno-kaido-racing-dev-v1",
     "description": ""
   }
 ]
